@@ -1,5 +1,9 @@
 # Kortem Chat: a WhatsApp booking assistant for appointment-based businesses
 
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white)](https://www.whatsapp.com/)
+![LLM Agents](https://img.shields.io/badge/LLM_Agents-7D3C98)
+
+
 *English | [Español](README.es.md)*
 
 A case study of Kortem Chat, an AI assistant that takes care of appointments over WhatsApp for businesses that run on their calendar. A team project built by three of us; this repo covers the problem, what the product does and my part in it. The source code is private and stays private.

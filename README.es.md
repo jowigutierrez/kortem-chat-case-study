@@ -1,10 +1,9 @@
+[English](README.md) · **Español**
+
 # Kortem Chat: un asistente de reservas por WhatsApp para negocios con agenda
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white)](https://www.whatsapp.com/)
 ![LLM Agents](https://img.shields.io/badge/LLM_Agents-7D3C98)
-
-
-*Español | [English](README.md)*
 
 Caso de estudio de Kortem Chat, un asistente de IA que se ocupa de las citas por WhatsApp para negocios que viven de su agenda. Un proyecto de equipo entre tres; este repo cuenta el problema, lo que hace el producto y mi parte. El código fuente es privado y seguirá siéndolo.
 
